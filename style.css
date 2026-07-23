@@ -1,0 +1,292 @@
+html{
+    scroll-behavior:smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111;
+    padding:6px;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+    background:#e8e8e8;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+}
+
+/* Navbar */
+
+nav{
+    width:85%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 0;
+    position:relative;
+    z-index:5;
+}
+
+.logo h2{
+    font-size:35px;
+    font-weight:700;
+    color:#222;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#0d5cff;
+}
+
+.active{
+    color:#0d5cff;
+}
+
+.social{
+    display:flex;
+    gap:25px;
+    color:#222;
+    font-size:22px;
+}
+
+/* Hero */
+
+.hero{
+    width:85%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:80vh;
+    position:relative;
+}
+
+.content{
+    width:45%;
+    z-index:2;
+}
+
+.content h1{
+    font-size:70px;
+    line-height:1.1;
+    color:#222;
+}
+
+.content span{
+    color:#0d5cff;
+}
+
+.content p{
+    margin:30px 0;
+    color:#555;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.content button{
+    padding:16px 40px;
+    border:none;
+    background:#0d5cff;
+    color:white;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.content button:hover{
+    background:#0047d6;
+}
+
+/* Car */
+
+.car-image{
+    width:55%;
+    z-index:3;
+}
+
+.car-image img{
+    width:100%;
+}
+
+/* Blue Right Shape */
+
+.blue-shape{
+    position:absolute;
+    top:0;
+    right:0;
+    width:450px;
+    height:450px;
+    background:#0d5cff;
+    clip-path:polygon(35% 0,100% 0,100% 100%,0 35%);
+}
+
+/* Diamond */
+
+.diamond{
+    position:absolute;
+    right:120px;
+    top:120px;
+    width:350px;
+    height:350px;
+    border:25px solid #0d5cff;
+    transform:rotate(45deg);
+    z-index:1;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+/* About */
+
+#about{
+    width:85%;
+    margin:100px auto;
+}
+
+#about h2{
+    font-size:45px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+#about p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* Review */
+
+#review{
+    width:85%;
+    margin:100px auto;
+}
+
+#review h2{
+    font-size:45px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+#review p{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* Featured */
+
+#featured{
+    width:85%;
+    margin:100px auto;
+}
+
+#featured h2{
+    font-size:45px;
+    color:#222;
+    margin-bottom:30px;
+}
+
+#featured h3{
+    color:#0d5cff;
+    margin-top:20px;
+}
+
+#featured p{
+    color:#555;
+}
+
+/* Contact */
+
+#contact{
+    width:85%;
+    margin:100px auto;
+}
+
+#contact h2{
+    font-size:45px;
+    color:#222;
+    margin-bottom:30px;
+}
+
+#contact form{
+    max-width:600px;
+}
+
+#contact input,
+#contact textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+#contact button{
+    padding:15px 35px;
+    border:none;
+    background:#0d5cff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#contact button:hover{
+    background:#0047d6;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .content{
+        width:100%;
+        margin-top:40px;
+    }
+
+    .car-image{
+        width:100%;
+        margin-top:50px;
+    }
+
+    .content h1{
+        font-size:45px;
+    }
+
+    .blue-shape,
+    .diamond{
+        display:none;
+    }
+}
